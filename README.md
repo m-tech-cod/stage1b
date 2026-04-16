@@ -6,6 +6,7 @@ A modern and responsive developer profile card built with **HTML, CSS, and Vanil
 
 ## Live Demo
 
+https://m-tech-cod.github.io/stage1b/
 
 ---
 
@@ -30,12 +31,12 @@ A modern and responsive developer profile card built with **HTML, CSS, and Vanil
 ## Project Structure
 
 stage1b/
-│ ├── index.html
-│ ├── profile.css
-│ └── profile.js
-│
-├── images/
-│ └── tof.jpeg
+images/tof.jpeg
+
+index.html
+profile.css
+profile.js
+README.md
 
 ---
 
